@@ -58,6 +58,29 @@
             background:orange;
         }
 
+        .card-wrapper .card3 input{
+            position:relative;
+            top:30px;
+            left:10px;
+            margin:5px;
+            width:90%;
+            height:40px;
+            outline:0;
+            
+        }
+
+        .card-wrapper .card3 button{
+            position:relative;
+            top:50px;
+            left:15px;
+            width:90%;
+            height:40px;
+            border:none;
+            background:yellowgreen;
+            color:black;
+            cursor: pointer;
+        }
+
     </style>
 </head>
 <body>
@@ -73,7 +96,13 @@
             <div class="card2"></div>
 
             <div class="card3">
-               
+                <p id="msg"></p>
+
+               <input type="text" id="username" name="username" placeholder="Create username"><br>
+               <input type="text" id="email" name="email" placeholder="Enter valid email"><br>
+               <input type="password" id="password" name="password" placeholder="Create password"><br>
+               <input type="password" id="cpassword" name="cpassword" placeholder="Confirm password"><br>
+               <button id="btn-register">create account</button>
             </div>
         </div>
     </div>
